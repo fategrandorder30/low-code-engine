@@ -30,3 +30,5 @@ export const eventBus = {
 eventBus.$on = eventBus.on.bind(eventBus)
 eventBus.$off = eventBus.off.bind(eventBus)
 eventBus.$emit = eventBus.emit.bind(eventBus)
+
+export default eventBus
